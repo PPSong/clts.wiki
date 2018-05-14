@@ -3,7 +3,8 @@
 检查token是否过期: [GET] http://localhost:3300/auth/check    (如果返回code=1说明token可用, -1表示token已过期)<br>
 
 restful 接口调用:<br>
-获取某表一条数据: [GET] http://localhost:3300/api/:table/:id<br>
+获取某表一条数据: [GET] /api/:table/:id<br>
+获取某表列表数据: [GET] /api/User?curPage=0&perPage=20<br>
 
 在前端代码中调用:
 ```javascript
@@ -12,5 +13,14 @@ try {
 } catch (err) {
     console.error("error code: ", err.code);
     console.error("error msg: ", err.message);
+}
+```
+
+接口返回数据结构:
+```javascript
+{
+    code:1,      //结果码，1表示正确，-1表示无权限
+    data: {...},      //业务数据，可能是字符串/字典对象/数组对象
+    msg: '消息内容'     //消息内容字符串，有的接口可能叫做 message
 }
 ```
