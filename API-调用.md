@@ -1,10 +1,22 @@
 权限相关接口调用:<br>
-登录账户: [POST] http://localhost:3300/auth/signin (参数 username, password)<br>
-检查token是否过期: [GET] http://localhost:3300/auth/check    (如果返回code=1说明token可用, -1表示token已过期)<br>
+登录账户: 
+```
+[POST] http://localhost:3300/auth/signin (参数 username, password)
+```
+检查token是否过期: 
+```
+[GET] http://localhost:3300/auth/check    (如果返回code=1说明token可用, -1表示token已过期)
+```
 
 restful 接口调用:<br>
-获取某表一条数据: [GET] /api/:table/:id<br>
-获取某表列表数据: [GET] /api/User?curPage=0&perPage=20<br>
+获取某表一条数据: 
+```
+[GET] /api/:table/:id
+```
+获取某表列表数据: 
+```
+[GET] /api/User?curPage=0&perPage=20
+```
 
 在前端代码中调用:
 ```javascript
